@@ -99,12 +99,14 @@
 
     /* Compact sidebar: keep the identity and utilities present, but let the
        navigation breathe and keep more destinations visible at once. */
-    aside.fixed {
-      width: 236px !important;
-    }
+    @media (min-width: 1024px) {
+      aside.fixed {
+        width: 236px !important;
+      }
 
-    .lg\:ml-\[280px\] {
-      margin-left: 236px !important;
+      .lg\:ml-\[280px\] {
+        margin-left: 236px !important;
+      }
     }
 
     aside.fixed > div:first-child {
