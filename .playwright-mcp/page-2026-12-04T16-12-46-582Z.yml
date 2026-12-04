@@ -1,0 +1,208 @@
+- generic [ref=f10e1]:
+  - generic [ref=f10e3]:
+    - complementary [ref=f10e285]:
+      - generic [ref=f10e286]:
+        - img "Jonel Garban portrait" [ref=f10e287]
+        - generic [ref=f10e288]: Jonel Garban
+        - generic [ref=f10e289]: Web Developer & Technical VA
+        - generic [ref=f10e290]: Available for new clients
+      - navigation "Primary" [ref=f10e293]:
+        - generic [ref=f10e294]:
+          - button "Home" [ref=f10e295] [cursor=pointer]
+          - button "About" [ref=f10e299] [cursor=pointer]
+          - button "Services" [ref=f10e303] [cursor=pointer]
+          - button "Tools" [ref=f10e307] [cursor=pointer]
+          - button "Projects" [ref=f10e310] [cursor=pointer]
+          - button "Contact" [ref=f10e313] [cursor=pointer]
+      - generic [ref=f10e317]:
+        - link "garbanjonel@gmail.com" [ref=f10e318] [cursor=pointer]:
+          - /url: mailto:garbanjonel@gmail.com?subject=VA%20Inquiry%20for%20Jonel
+        - generic [ref=f10e323]:
+          - link "GitHub" [ref=f10e324] [cursor=pointer]:
+            - /url: https://github.com/jonelgwrbsn
+          - link "Facebook" [ref=f10e328] [cursor=pointer]:
+            - /url: https://www.facebook.com/profile.php?id=61565935347063
+          - link "Email" [ref=f10e331] [cursor=pointer]:
+            - /url: mailto:garbanjonel@gmail.com?subject=VA%20Inquiry%20for%20Jonel
+    - generic [ref=f10e14]:
+      - text: ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗ ↗
+      - generic [ref=f10e16]:
+        - generic [ref=f10e17]:
+          - generic [ref=f10e18]: Tools I Use
+          - heading "Tools I use to get the work done." [level=2] [ref=f10e249]
+          - paragraph [ref=f10e23]: A practical stack for building, checking, documenting, and improving digital work.
+        - generic [ref=f10e24]:
+          - generic [ref=f10e25]:
+            - generic [ref=f10e31]:
+              - heading "AI & Productivity Assistants" [level=3] [ref=f10e32]
+              - paragraph [ref=f10e33]: For research, drafting, automation ideas, client communication
+            - generic [ref=f10e34]:
+              - button "View how Jonel uses ChatGPT" [expanded] [ref=f10e250] [cursor=pointer]:
+                - generic [ref=f10e36]:
+                  - generic [ref=f10e40]: ChatGPT
+                  - generic "Advanced" [ref=f10e41]
+                - generic [ref=f10e42]:
+                  - text: SOP drafts, research summaries •
+                  - generic [ref=f10e43]: Advanced
+              - button "View how Jonel uses Claude" [ref=f10e252] [cursor=pointer]:
+                - generic [ref=f10e45]:
+                  - generic [ref=f10e48]: Claude
+                  - generic "Advanced" [ref=f10e49]
+                - generic [ref=f10e50]:
+                  - text: Data cleanup formulas, writing •
+                  - generic [ref=f10e51]: Advanced
+              - button "View how Jonel uses Gemini" [ref=f10e254] [cursor=pointer]:
+                - generic [ref=f10e53]:
+                  - generic [ref=f10e56]: Gemini
+                  - generic "Intermediate" [ref=f10e57]
+                - generic [ref=f10e58]:
+                  - text: Quick research •
+                  - generic [ref=f10e59]: Intermediate
+              - button "View how Jonel uses Meta AI" [ref=f10e256] [cursor=pointer]:
+                - generic [ref=f10e61]:
+                  - generic [ref=f10e65]: Meta AI
+                  - generic "Intermediate" [ref=f10e66]
+                - generic [ref=f10e67]:
+                  - text: Brainstorming •
+                  - generic [ref=f10e68]: Intermediate
+          - generic [ref=f10e69]:
+            - generic [ref=f10e75]:
+              - heading "Communication & Email" [level=3] [ref=f10e76]
+              - paragraph [ref=f10e77]: Inbox management, scheduling, client updates
+            - generic [ref=f10e78]:
+              - button "View how Jonel uses Gmail" [ref=f10e258] [cursor=pointer]:
+                - generic [ref=f10e80]:
+                  - generic [ref=f10e84]: Gmail
+                  - generic "Advanced" [ref=f10e85]
+                - generic [ref=f10e86]:
+                  - text: Filters, labels, inbox zero •
+                  - generic [ref=f10e87]: Advanced
+              - button "View how Jonel uses Outlook" [ref=f10e260] [cursor=pointer]:
+                - generic [ref=f10e89]:
+                  - generic [ref=f10e93]: Outlook
+                  - generic "Advanced" [ref=f10e94]
+                - generic [ref=f10e95]:
+                  - text: Calendar, scheduling •
+                  - generic [ref=f10e96]: Advanced
+              - button "View how Jonel uses Google Workspace" [ref=f10e262] [cursor=pointer]:
+                - generic [ref=f10e98]:
+                  - generic [ref=f10e102]: Google Workspace
+                  - generic "Advanced" [ref=f10e103]
+                - generic [ref=f10e104]:
+                  - text: Docs/Sheets collaboration •
+                  - generic [ref=f10e105]: Advanced
+              - button "View how Jonel uses Zoom / Slack" [ref=f10e264] [cursor=pointer]:
+                - generic [ref=f10e107]:
+                  - generic [ref=f10e111]: Zoom / Slack
+                  - generic "Intermediate" [ref=f10e112]
+                - generic [ref=f10e113]:
+                  - text: Client comms •
+                  - generic [ref=f10e114]: Intermediate
+          - generic [ref=f10e115]:
+            - generic [ref=f10e122]:
+              - heading "Developer Tools" [level=3] [ref=f10e123]
+              - paragraph [ref=f10e124]: Website management, debugging, API integration
+            - generic [ref=f10e125]:
+              - button "View how Jonel uses VS Code" [ref=f10e266] [cursor=pointer]:
+                - generic [ref=f10e127]:
+                  - generic [ref=f10e132]: VS Code
+                  - generic "Advanced" [ref=f10e133]
+                - generic [ref=f10e134]:
+                  - text: HTML/CSS/JS fixes •
+                  - generic [ref=f10e135]: Advanced
+              - button "View how Jonel uses GitHub / Git" [ref=f10e268] [cursor=pointer]:
+                - generic [ref=f10e137]:
+                  - generic [ref=f10e142]: GitHub / Git
+                  - generic "Intermediate" [ref=f10e143]
+                - generic [ref=f10e144]:
+                  - text: Version control •
+                  - generic [ref=f10e145]: Intermediate
+              - button "View how Jonel uses Chrome DevTools" [ref=f10e270] [cursor=pointer]:
+                - generic [ref=f10e147]:
+                  - generic [ref=f10e150]: Chrome DevTools
+                  - generic "Advanced" [ref=f10e151]
+                - generic [ref=f10e152]:
+                  - text: Debugging •
+                  - generic [ref=f10e153]: Advanced
+              - button "View how Jonel uses Postman" [ref=f10e272] [cursor=pointer]:
+                - generic [ref=f10e155]:
+                  - generic [ref=f10e159]: Postman
+                  - generic "Intermediate" [ref=f10e160]
+                - generic [ref=f10e161]:
+                  - text: API testing •
+                  - generic [ref=f10e162]: Intermediate
+              - button "View how Jonel uses Figma" [ref=f10e274] [cursor=pointer]:
+                - generic [ref=f10e164]:
+                  - generic [ref=f10e171]: Figma
+                  - generic "Intermediate" [ref=f10e172]
+                - generic [ref=f10e173]:
+                  - text: UI tweaks •
+                  - generic [ref=f10e174]: Intermediate
+              - button "View how Jonel uses Three.js" [ref=f10e276] [cursor=pointer]:
+                - generic [ref=f10e176]:
+                  - generic [ref=f10e180]: Three.js
+                  - generic "Intermediate" [ref=f10e181]
+                - generic [ref=f10e182]:
+                  - text: Interactive 3D hero scenes, product viewers •
+                  - generic [ref=f10e183]: Intermediate
+          - generic [ref=f10e184]:
+            - generic [ref=f10e191]:
+              - heading "Data & Admin Tools" [level=3] [ref=f10e192]
+              - paragraph [ref=f10e193]: Data entry, reporting, documentation
+            - generic [ref=f10e194]:
+              - button "View how Jonel uses Google Sheets/Excel" [ref=f10e278] [cursor=pointer]:
+                - generic [ref=f10e196]:
+                  - generic [ref=f10e200]: Google Sheets/Excel
+                  - generic "Advanced" [ref=f10e201]
+                - generic [ref=f10e202]:
+                  - text: Pivot, cleanup •
+                  - generic [ref=f10e203]: Advanced
+              - button "View how Jonel uses SQL" [ref=f10e280] [cursor=pointer]:
+                - generic [ref=f10e205]:
+                  - generic [ref=f10e210]: SQL
+                  - generic "Intermediate" [ref=f10e211]
+                - generic [ref=f10e212]:
+                  - text: Queries, ETL •
+                  - generic [ref=f10e213]: Intermediate
+              - button "View how Jonel uses Notion/Trello" [ref=f10e281] [cursor=pointer]:
+                - generic [ref=f10e215]:
+                  - generic [ref=f10e219]: Notion/Trello
+                  - generic "Advanced" [ref=f10e220]
+                - generic [ref=f10e221]:
+                  - text: Task management •
+                  - generic [ref=f10e222]: Advanced
+              - button "View how Jonel uses Canva" [ref=f10e283] [cursor=pointer]:
+                - generic [ref=f10e224]:
+                  - generic [ref=f10e231]: Canva
+                  - generic "Intermediate" [ref=f10e232]
+                - generic [ref=f10e233]:
+                  - text: Social graphics •
+                  - generic [ref=f10e234]: Intermediate
+      - contentinfo [ref=f10e235]:
+        - generic [ref=f10e237]:
+          - link "Email" [ref=f10e238] [cursor=pointer]:
+            - /url: mailto:garbanjonel@gmail.com?subject=VA%20Inquiry%20for%20Jonel
+          - link "GitHub" [ref=f10e242] [cursor=pointer]:
+            - /url: https://github.com/jonelgwrbsn
+          - link "Facebook" [ref=f10e246] [cursor=pointer]:
+            - /url: https://www.facebook.com/profile.php?id=61565935347063
+  - dialog "ChatGPT" [ref=f10e346]:
+    - generic [ref=f10e347]:
+      - generic [ref=f10e351]:
+        - generic [ref=f10e352]: How I use it
+        - heading "ChatGPT" [level=2] [ref=f10e353]
+      - button "Close ChatGPT details" [active] [ref=f10e354] [cursor=pointer]: ×
+    - paragraph [ref=f10e355]: "I use ChatGPT as a thinking and production partner: turning rough requests into clear, client-ready work while keeping the final output practical and on-brand."
+    - generic [ref=f10e356]:
+      - generic [ref=f10e357]: Typical work
+      - list [ref=f10e358]:
+        - listitem [ref=f10e359]: Research and summarize information into useful takeaways
+        - listitem [ref=f10e360]: Draft SOPs, emails, documentation, and client updates
+        - listitem [ref=f10e361]: Break down workflows and explore automation ideas
+        - listitem [ref=f10e362]: Refine structure, tone, copy, and communication before delivery
+    - generic [ref=f10e363]:
+      - generic [ref=f10e364]: My workflow
+      - paragraph [ref=f10e365]: I provide the goal, context, and constraints, review the result, then adapt and verify the final deliverable before it is shared.
+    - generic [ref=f10e366]:
+      - generic [ref=f10e367]: Advanced
+      - generic [ref=f10e368]: AI & Productivity Assistants

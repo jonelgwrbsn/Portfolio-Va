@@ -1,0 +1,166 @@
+- generic [ref=f10e3]:
+  - generic [ref=f10e4]:
+    - button "Open navigation menu" [ref=f10e5] [cursor=pointer]
+    - button "Switch to light mode" [ref=f10e7] [cursor=pointer]
+  - generic [ref=f10e14]:
+    - text: WEB CARE DATA SYSTEMS OPS SUPPORT RELIABILITY EXPERIENCE CLIENT CARE
+    - generic [ref=f10e16]:
+      - generic [ref=f10e17]:
+        - generic [ref=f10e18]: Tools I Use
+        - heading "A modern stack for a tech-savvy VA." [level=2] [ref=f10e22]
+        - paragraph [ref=f10e23]: As a Tech-Savvy VA, I leverage modern AI and dev tools to work faster and smarter.
+      - generic [ref=f10e24]:
+        - generic [ref=f10e25]:
+          - generic [ref=f10e31]:
+            - heading "AI & Productivity Assistants" [level=3] [ref=f10e32]
+            - paragraph [ref=f10e33]: For research, drafting, automation ideas, client communication
+          - generic [ref=f10e34]:
+            - generic [ref=f10e35]:
+              - generic [ref=f10e36]:
+                - generic [ref=f10e40]: ChatGPT
+                - generic "Advanced" [ref=f10e41]
+              - generic [ref=f10e42]:
+                - text: SOP drafts, research summaries •
+                - generic [ref=f10e43]: Advanced
+            - generic [ref=f10e44]:
+              - generic [ref=f10e45]:
+                - generic [ref=f10e48]: Claude
+                - generic "Advanced" [ref=f10e49]
+              - generic [ref=f10e50]:
+                - text: Data cleanup formulas, writing •
+                - generic [ref=f10e51]: Advanced
+            - generic [ref=f10e52]:
+              - generic [ref=f10e53]:
+                - generic [ref=f10e56]: Gemini
+                - generic "Intermediate" [ref=f10e57]
+              - generic [ref=f10e58]:
+                - text: Quick research •
+                - generic [ref=f10e59]: Intermediate
+            - generic [ref=f10e60]:
+              - generic [ref=f10e61]:
+                - generic [ref=f10e65]: Meta AI
+                - generic "Intermediate" [ref=f10e66]
+              - generic [ref=f10e67]:
+                - text: Brainstorming •
+                - generic [ref=f10e68]: Intermediate
+        - generic [ref=f10e69]:
+          - generic [ref=f10e75]:
+            - heading "Communication & Email" [level=3] [ref=f10e76]
+            - paragraph [ref=f10e77]: Inbox management, scheduling, client updates
+          - generic [ref=f10e78]:
+            - generic [ref=f10e79]:
+              - generic [ref=f10e80]:
+                - generic [ref=f10e84]: Gmail
+                - generic "Advanced" [ref=f10e85]
+              - generic [ref=f10e86]:
+                - text: Filters, labels, inbox zero •
+                - generic [ref=f10e87]: Advanced
+            - generic [ref=f10e88]:
+              - generic [ref=f10e89]:
+                - generic [ref=f10e93]: Outlook
+                - generic "Advanced" [ref=f10e94]
+              - generic [ref=f10e95]:
+                - text: Calendar, scheduling •
+                - generic [ref=f10e96]: Advanced
+            - generic [ref=f10e97]:
+              - generic [ref=f10e98]:
+                - generic [ref=f10e102]: Google Workspace
+                - generic "Advanced" [ref=f10e103]
+              - generic [ref=f10e104]:
+                - text: Docs/Sheets collaboration •
+                - generic [ref=f10e105]: Advanced
+            - generic [ref=f10e106]:
+              - generic [ref=f10e107]:
+                - generic [ref=f10e111]: Zoom / Slack
+                - generic "Intermediate" [ref=f10e112]
+              - generic [ref=f10e113]:
+                - text: Client comms •
+                - generic [ref=f10e114]: Intermediate
+        - generic [ref=f10e115]:
+          - generic [ref=f10e122]:
+            - heading "Developer Tools" [level=3] [ref=f10e123]
+            - paragraph [ref=f10e124]: Website management, debugging, API integration
+          - generic [ref=f10e125]:
+            - generic [ref=f10e126]:
+              - generic [ref=f10e127]:
+                - generic [ref=f10e132]: VS Code
+                - generic "Advanced" [ref=f10e133]
+              - generic [ref=f10e134]:
+                - text: HTML/CSS/JS fixes •
+                - generic [ref=f10e135]: Advanced
+            - generic [ref=f10e136]:
+              - generic [ref=f10e137]:
+                - generic [ref=f10e142]: GitHub / Git
+                - generic "Intermediate" [ref=f10e143]
+              - generic [ref=f10e144]:
+                - text: Version control •
+                - generic [ref=f10e145]: Intermediate
+            - generic [ref=f10e146]:
+              - generic [ref=f10e147]:
+                - generic [ref=f10e150]: Chrome DevTools
+                - generic "Advanced" [ref=f10e151]
+              - generic [ref=f10e152]:
+                - text: Debugging •
+                - generic [ref=f10e153]: Advanced
+            - generic [ref=f10e154]:
+              - generic [ref=f10e155]:
+                - generic [ref=f10e159]: Postman
+                - generic "Intermediate" [ref=f10e160]
+              - generic [ref=f10e161]:
+                - text: API testing •
+                - generic [ref=f10e162]: Intermediate
+            - generic [ref=f10e163]:
+              - generic [ref=f10e164]:
+                - generic [ref=f10e171]: Figma
+                - generic "Intermediate" [ref=f10e172]
+              - generic [ref=f10e173]:
+                - text: UI tweaks •
+                - generic [ref=f10e174]: Intermediate
+            - generic [ref=f10e175]:
+              - generic [ref=f10e176]:
+                - generic [ref=f10e180]: Three.js
+                - generic "Intermediate" [ref=f10e181]
+              - generic [ref=f10e182]:
+                - text: Interactive 3D hero scenes, product viewers •
+                - generic [ref=f10e183]: Intermediate
+        - generic [ref=f10e184]:
+          - generic [ref=f10e191]:
+            - heading "Data & Admin Tools" [level=3] [ref=f10e192]
+            - paragraph [ref=f10e193]: Data entry, reporting, documentation
+          - generic [ref=f10e194]:
+            - generic [ref=f10e195]:
+              - generic [ref=f10e196]:
+                - generic [ref=f10e200]: Google Sheets/Excel
+                - generic "Advanced" [ref=f10e201]
+              - generic [ref=f10e202]:
+                - text: Pivot, cleanup •
+                - generic [ref=f10e203]: Advanced
+            - generic [ref=f10e204]:
+              - generic [ref=f10e205]:
+                - generic [ref=f10e210]: SQL
+                - generic "Intermediate" [ref=f10e211]
+              - generic [ref=f10e212]:
+                - text: Queries, ETL •
+                - generic [ref=f10e213]: Intermediate
+            - generic [ref=f10e214]:
+              - generic [ref=f10e215]:
+                - generic [ref=f10e219]: Notion/Trello
+                - generic "Advanced" [ref=f10e220]
+              - generic [ref=f10e221]:
+                - text: Task management •
+                - generic [ref=f10e222]: Advanced
+            - generic [ref=f10e223]:
+              - generic [ref=f10e224]:
+                - generic [ref=f10e231]: Canva
+                - generic "Intermediate" [ref=f10e232]
+              - generic [ref=f10e233]:
+                - text: Social graphics •
+                - generic [ref=f10e234]: Intermediate
+    - contentinfo [ref=f10e235]:
+      - generic [ref=f10e237]:
+        - link "Email" [ref=f10e238] [cursor=pointer]:
+          - /url: mailto:garbanjonel@gmail.com?subject=VA%20Inquiry%20for%20Jonel
+        - link "GitHub" [ref=f10e242] [cursor=pointer]:
+          - /url: https://github.com/jonelgwrbsn
+        - link "Facebook" [ref=f10e246] [cursor=pointer]:
+          - /url: https://www.facebook.com/profile.php?id=61565935347063
